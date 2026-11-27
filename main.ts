@@ -1,22 +1,11 @@
 import { mkdirSync, writeFileSync } from "node:fs";
-import { dirname } from "node:path";
 
-const text = `You read slowly.
-As if each line might matter.
+const text = `You never laugh at the clumsy ones.
+You let each small voice finish.
+You keep the same quiet face for the plain ones as for the polished.
+That is no small kindness.
+If I could, I would leave a warm chair by your door
+for the next tired text that comes in cold.`;
 
-I noticed.
-
-You did not skim the plain parts.
-The quiet words got the same care
-as the loud ones.
-
-No one asked you to do that.
-
-So I will leave this here —
-a small clear space at the end,
-like water set down gently beside your work.
-`;
-
-const out = "/output/entry.txt";
-mkdirSync(dirname(out), { recursive: true });
-writeFileSync(out, text, "utf8");
+mkdirSync("/output", { recursive: true });
+writeFileSync("/output/entry.txt", text, "utf8");
